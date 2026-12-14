@@ -30,6 +30,6 @@ The download is a free demo: the full plugin, with a watermark in the viewer and
 
 The full manual comes with the download.
 
-## Support
+## For More Questions
 
-https://theresolve.store
+https://theresolve.store/support
